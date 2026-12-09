@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report a bug, regression, or documentation issue
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reporting an issue! Please do not include credentials, API keys, or sensitive data.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug or doc issue.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Affected area
+      description: Version, environment, or section of docs affected.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Release / Version
+      placeholder: e.g. v1.0.0 or latest
