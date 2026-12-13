@@ -54,7 +54,8 @@ Coordinating dozens to hundreds of autonomous multi-rotors in close proximity re
 |---|---|---|
 | **Simulated Fleet Scale** | `1,000 drones` | Measured on vectorized `tara-sim` & black-box WebGL replay |
 | **Show Validation Speed** | `Sub-second (500 drones)` | Optimized from 36 s down to seconds with CI regression guard |
-| **Automated Test Suite** | `1,994 tests / 214+ PRs` | End-to-end PX4 SITL + Gazebo V1 acceptance gates passed |
+| **Automated Test Suite** | `1,821+ Studio / 1,994+ total` | End-to-end PX4 SITL + Gazebo V1 acceptance gates passed; V2 Scene Graph suite green |
+| **Trajectory Tracking** | `5 cm (simulation)` | Onboard velocity + acceleration feedforward follower with fail-closed emergency frames |
 | **Safety Envelopes** | `0.5 m / 2.0 m / 120 m` | Pre-flight launch tolerance, lateral RTL ring, and hard altitude cap |
 | **RF Link Layer** | `10 Hz down / 0.5 Hz up` | Asymmetric broadcast downlink + slotted TDMA uplink with HMAC-SHA256 |
 

@@ -4,6 +4,12 @@ All notable product updates, milestones, and public release notes for **Taramand
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [V2 Scene Graph & Sprint 3 Readiness] — 2026-12-14
+
+- **Sprint 1 (Safety & CI)** and **Sprint 2 (Integration & Release Stability)** reached **100% completion**; **Sprint 3** at **9/11 complete**.
+- **V2 Choreography Engine:** Completed the 3D Scene Graph backend (2D/3D parametric shapes, Bezier splines, hull fit, keyframe animation, text & QR code formations, and array modifiers) with **1,821+ Studio tests** passing.
+- **Autonomy & RF Security:** Added authenticated broadcast triggers (keyed tag + anti-replay counter, fail-closed emergency frames) and onboard velocity/acceleration feedforward achieving **5 cm tracking** in simulation.
+
 ## [Public Showcase] — 2026-12-09
 
 - Launched public showcase, release-notes, and community issue tracker while core flight/GCS codebase continues in private development.
