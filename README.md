@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="docs/assets/hero_bento.png" alt="Taramandal — 3D Drone Light-Show Studio, GCS & Sub-250g Swarm UAVs" width="100%" />
+</div>
+
+<div align="center">
 
 # Taramandal — Autonomous Drone Light-Show Platform
 
